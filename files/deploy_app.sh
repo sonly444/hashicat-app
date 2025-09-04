@@ -13,7 +13,8 @@ cat << EOM > /var/www/html/index.html
   <!-- BEGIN -->
   <center><img src="http://${PLACEHOLDER}/${WIDTH}/${HEIGHT}"></img></center>
   <center><h2>Meow World!</h2></center>
-  Welcome to ${PREFIX}'s app. Replace this text with your own.
+  ORIGINAL Msg : Welcome to ${PREFIX}'s app. Replace this text with your own.
+  CHANGED Msg : 퇴근하고 싶으십니까? 無!!
   <!-- END -->
 
   </div>
